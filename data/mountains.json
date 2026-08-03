@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "云顶山",
+    "leader": "admin",
+    "invite_code": "YGS88888",
+    "description": "新手友好，稳定组队，摸金首选",
+    "created_at": "2026-08-02 00:00:00"
+  },
+  {
+    "id": 2,
+    "name": "摸金阁",
+    "leader": "夜行者",
+    "invite_code": "MJQ6688",
+    "description": "高手速通，全图搜刮，撤离率高",
+    "created_at": "2026-08-02 00:00:00"
+  }
+]
